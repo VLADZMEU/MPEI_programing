@@ -1,0 +1,10 @@
+101 Ivanov Ivan Ivanovich 2008 1 5 4 5 1
+101 Petrova Anna Sergeevna 2011 0 4 5 4 0
+101 Sidorov Petr Alekseevich 2010 1 3 3 4 0
+102 Smirnova Olga Pavlovna 2012 0 5 5 5 1
+102 Kuznetsov Dmitry Igorevich 2009 1 2 4 3 0
+102 Popova Maria Andreevna 2011 0 4 3 5 0
+103 Volkov Artem Olegovich 2007 1 3 4 4 1
+103 Morozova Elena Viktorovna 2010 0 5 4 4 1
+103 Lebedev Nikita Denisovich 2012 1 4 4 3 0
+104 Novikova Daria Maksimovna 2008 0 5 5 4 1
